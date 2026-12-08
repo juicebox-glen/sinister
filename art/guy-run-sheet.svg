@@ -1,0 +1,412 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="160" viewBox="0 0 1280 160" shape-rendering="crispEdges">
+<title>Run right</title>
+<desc>Eight 160 by 160 frames, 80 milliseconds apiece. Both feet leave the ground on frames four and eight. The floor is at y=150 in each frame.</desc>
+<g id="run-01" transform="translate(35 0)">
+<title>1. landing</title>
+<g id="run-01-body" transform="translate(0 10)">
+<g id="run-01-far-arm" transform="translate(0 -2)">
+<path id="run-01-far-arm-bent-arm" fill="#EAB997" d="M70 90h10v5H70zM70 95h10v5H70zM65 100h20v5H65zM65 105h20v5H65z"/>
+<path id="run-01-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h10v5H60zM60 85h20v5H60zM65 90h15v5H65zM70 95h10v5H70z"/>
+
+</g>
+<path id="run-01-far-leg" fill="#242121" d="M50 110h10v5H50zM50 115h20v5H50zM55 120h15v5H55zM60 125h10v5H60zM60 130h20v5H60zM60 135h20v5H60z"/>
+<path id="run-01-far-foot" fill="#595050" d="M60 130h20v5H60zM60 135h20v5H60z"/>
+
+<path id="run-01-near-leg" fill="#595050" d="M10 110h25v5H10zM10 115h25v5H10zM15 120h20v5H15zM25 125h10v5H25z"/>
+<g id="run-01-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-01-near-arm" transform="translate(0 -2)">
+<path id="run-01-near-arm-bent-arm" fill="#EAB997" d="M20 90h20v5H20zM20 95h20v5H20zM20 100h15v5H20zM20 105h10v5H20z"/>
+<path id="run-01-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM20 85h10v5H20zM20 90h10v5H20zM20 95h10v5H20z"/>
+<path id="run-01-near-arm-cuff" fill="#C64655" d="M20 95h10v5H20z"/>
+</g>
+</g>
+<g id="run-01-head" transform="translate(5 9)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-02" transform="translate(195 0)">
+<title>2. compression</title>
+<g id="run-02-body" transform="translate(0 15)">
+<g id="run-02-far-arm" transform="translate(0 0)">
+<path id="run-02-far-arm-bent-arm" fill="#EAB997" d="M70 90h10v5H70zM70 95h10v5H70zM70 100h20v5H70zM70 105h20v5H70z"/>
+<path id="run-02-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h10v5H60zM60 85h20v5H60zM65 90h15v5H65zM70 95h10v5H70z"/>
+
+</g>
+<path id="run-02-far-leg" fill="#242121" d="M50 110h10v5H50zM50 115h15v5H50zM55 120h15v5H55zM45 125h25v5H45zM45 130h20v5H45z"/>
+<path id="run-02-far-foot" fill="#595050" d="M45 125h20v5H45zM45 130h20v5H45z"/>
+
+<path id="run-02-near-leg" fill="#595050" d="M20 110h15v5H20zM15 115h25v5H15zM15 120h25v5H15zM25 125h15v5H25z"/>
+<g id="run-02-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-02-near-arm" transform="translate(0 0)">
+<path id="run-02-near-arm-bent-arm" fill="#EAB997" d="M20 90h10v5H20zM20 95h20v5H20zM20 100h20v5H20zM20 105h15v5H20z"/>
+<path id="run-02-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM20 85h10v5H20zM20 90h10v5H20zM20 95h10v5H20z"/>
+<path id="run-02-near-arm-cuff" fill="#C64655" d="M20 95h10v5H20z"/>
+</g>
+</g>
+<g id="run-02-head" transform="translate(5 13)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-03" transform="translate(355 0)">
+<title>3. push-off</title>
+<g id="run-03-body" transform="translate(0 10)">
+<g id="run-03-far-arm" transform="translate(0 2)">
+<path id="run-03-far-arm-bent-arm" fill="#EAB997" d="M75 90h10v5H75zM75 95h20v5H75zM75 100h20v5H75zM75 105h15v5H75z"/>
+<path id="run-03-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h15v5H60zM60 85h25v5H60zM70 90h15v5H70zM75 95h10v5H75z"/>
+
+</g>
+<path id="run-03-far-leg" fill="#242121" d="M50 110h10v5H50zM50 115h10v5H50zM45 120h15v5H45zM35 125h20v5H35zM35 130h15v5H35zM40 135h10v5H40z"/>
+<path id="run-03-far-foot" fill="#595050" d="M35 125h10v5H35zM35 130h15v5H35zM40 135h10v5H40z"/>
+<path id="run-03-leg-shadow" fill="#242121" d="M50 120h5v5H50zM50 125h5v5H50zM35 130h15v5H35z"/>
+<path id="run-03-near-leg" fill="#595050" d="M25 110h25v5H25zM25 115h25v5H25zM30 120h20v5H30zM30 125h20v5H30z"/>
+<g id="run-03-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-03-near-arm" transform="translate(0 2)">
+<path id="run-03-near-arm-bent-arm" fill="#EAB997" d="M15 90h10v5H15zM15 95h10v5H15zM15 100h20v5H15zM15 105h20v5H15z"/>
+<path id="run-03-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM15 85h15v5H15zM15 90h10v5H15zM15 95h10v5H15z"/>
+<path id="run-03-near-arm-cuff" fill="#C64655" d="M15 95h10v5H15z"/>
+</g>
+</g>
+<g id="run-03-head" transform="translate(5 10)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-04" transform="translate(515 0)">
+<title>4. flight</title>
+<g id="run-04-body" transform="translate(0 5)">
+<g id="run-04-far-arm" transform="translate(0 0)">
+<path id="run-04-far-arm-bent-arm" fill="#EAB997" d="M75 90h20v5H75zM75 95h20v5H75zM75 100h15v5H75zM75 105h10v5H75z"/>
+<path id="run-04-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h15v5H60zM60 85h25v5H60zM70 90h15v5H70zM75 95h10v5H75z"/>
+
+</g>
+<path id="run-04-far-leg" fill="#242121" d="M50 110h10v5H50zM25 115h15v5H25zM45 115h15v5H45zM25 120h30v5H25zM30 125h20v5H30z"/>
+<path id="run-04-far-foot" fill="#595050" d="M25 115h10v5H25zM25 120h15v5H25zM30 125h10v5H30z"/>
+<path id="run-04-leg-shadow" fill="#242121" d="M50 115h5v5H50zM25 120h15v5H25zM50 120h5v5H50zM35 125h5v5H35z"/>
+<path id="run-04-near-leg" fill="#595050" d="M25 110h25v5H25zM25 115h25v5H25zM40 120h10v5H40zM40 125h20v5H40zM45 130h15v5H45z"/>
+<g id="run-04-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-04-near-arm" transform="translate(0 0)">
+<path id="run-04-near-arm-bent-arm" fill="#EAB997" d="M15 90h10v5H15zM10 95h15v5H10zM10 100h20v5H10zM15 105h15v5H15z"/>
+<path id="run-04-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM15 85h15v5H15zM15 90h10v5H15zM15 95h10v5H15z"/>
+<path id="run-04-near-arm-cuff" fill="#C64655" d="M15 95h10v5H15z"/>
+</g>
+</g>
+<g id="run-04-head" transform="translate(5 7)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-05" transform="translate(675 0)">
+<title>5. landing</title>
+<g id="run-05-body" transform="translate(0 10)">
+<g id="run-05-far-arm" transform="translate(0 -2)">
+<path id="run-05-far-arm-bent-arm" fill="#EAB997" d="M75 90h20v5H75zM75 95h20v5H75zM75 100h15v5H75zM75 105h10v5H75z"/>
+<path id="run-05-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h15v5H60zM60 85h25v5H60zM70 90h15v5H70zM75 95h10v5H75z"/>
+
+</g>
+<path id="run-05-far-leg" fill="#242121" d="M30 110h15v5H30zM50 110h10v5H50zM30 115h30v5H30zM35 120h25v5H35zM45 125h10v5H45z"/>
+<path id="run-05-far-foot" fill="#595050" d="M30 110h15v5H30zM30 115h15v5H30z"/>
+<path id="run-05-leg-shadow" fill="#242121" d="M35 110h5v5H35zM45 115h5v5H45zM45 120h5v5H45z"/>
+<path id="run-05-near-leg" fill="#595050" d="M25 110h10v5H25zM25 115h20v5H25zM30 120h15v5H30zM35 125h10v5H35zM35 130h20v5H35zM35 135h20v5H35z"/>
+<g id="run-05-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-05-near-arm" transform="translate(0 -2)">
+<path id="run-05-near-arm-bent-arm" fill="#EAB997" d="M15 90h10v5H15zM15 95h10v5H15zM10 100h20v5H10zM10 105h20v5H10z"/>
+<path id="run-05-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM15 85h15v5H15zM15 90h10v5H15zM15 95h10v5H15z"/>
+<path id="run-05-near-arm-cuff" fill="#C64655" d="M15 95h10v5H15z"/>
+</g>
+</g>
+<g id="run-05-head" transform="translate(5 9)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-06" transform="translate(835 0)">
+<title>6. compression</title>
+<g id="run-06-body" transform="translate(0 15)">
+<g id="run-06-far-arm" transform="translate(0 0)">
+<path id="run-06-far-arm-bent-arm" fill="#EAB997" d="M75 90h10v5H75zM75 95h20v5H75zM75 100h20v5H75zM75 105h15v5H75z"/>
+<path id="run-06-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h15v5H60zM60 85h25v5H60zM70 90h15v5H70zM75 95h10v5H75z"/>
+
+</g>
+<path id="run-06-far-leg" fill="#242121" d="M40 110h20v5H40zM35 115h25v5H35zM35 120h25v5H35zM45 125h15v5H45z"/>
+<path id="run-06-far-foot" fill="#595050" d="M40 110h10v5H40zM35 115h15v5H35zM35 120h10v5H35z"/>
+<path id="run-06-leg-shadow" fill="#242121" d="M40 115h5v5H40zM45 120h5v5H45z"/>
+<path id="run-06-near-leg" fill="#595050" d="M25 110h10v5H25zM25 115h15v5H25zM30 120h15v5H30zM20 125h25v5H20zM20 130h20v5H20z"/>
+<g id="run-06-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-06-near-arm" transform="translate(0 0)">
+<path id="run-06-near-arm-bent-arm" fill="#EAB997" d="M15 90h10v5H15zM15 95h10v5H15zM15 100h20v5H15zM15 105h20v5H15z"/>
+<path id="run-06-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM15 85h15v5H15zM15 90h10v5H15zM15 95h10v5H15z"/>
+<path id="run-06-near-arm-cuff" fill="#C64655" d="M15 95h10v5H15z"/>
+</g>
+</g>
+<g id="run-06-head" transform="translate(5 13)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-07" transform="translate(995 0)">
+<title>7. push-off</title>
+<g id="run-07-body" transform="translate(0 10)">
+<g id="run-07-far-arm" transform="translate(0 2)">
+<path id="run-07-far-arm-bent-arm" fill="#EAB997" d="M70 90h10v5H70zM70 95h10v5H70zM70 100h20v5H70zM70 105h20v5H70z"/>
+<path id="run-07-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h10v5H60zM60 85h20v5H60zM65 90h15v5H65zM70 95h10v5H70z"/>
+
+</g>
+<path id="run-07-far-leg" fill="#242121" d="M50 110h25v5H50zM50 115h25v5H50zM55 120h20v5H55zM55 125h20v5H55z"/>
+<path id="run-07-far-foot" fill="#595050" d="M55 120h20v5H55zM55 125h20v5H55z"/>
+
+<path id="run-07-near-leg" fill="#595050" d="M25 110h10v5H25zM25 115h10v5H25zM20 120h15v5H20zM10 125h20v5H10zM10 130h15v5H10zM15 135h10v5H15z"/>
+<g id="run-07-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-07-near-arm" transform="translate(0 2)">
+<path id="run-07-near-arm-bent-arm" fill="#EAB997" d="M20 90h10v5H20zM20 95h20v5H20zM20 100h20v5H20zM20 105h15v5H20z"/>
+<path id="run-07-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM20 85h10v5H20zM20 90h10v5H20zM20 95h10v5H20z"/>
+<path id="run-07-near-arm-cuff" fill="#C64655" d="M20 95h10v5H20z"/>
+</g>
+</g>
+<g id="run-07-head" transform="translate(5 10)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+<g id="run-08" transform="translate(1155 0)">
+<title>8. flight</title>
+<g id="run-08-body" transform="translate(0 5)">
+<g id="run-08-far-arm" transform="translate(0 0)">
+<path id="run-08-far-arm-bent-arm" fill="#EAB997" d="M70 90h10v5H70zM65 95h15v5H65zM65 100h20v5H65zM70 105h15v5H70z"/>
+<path id="run-08-far-arm-t-shirt-sleeve" fill="#C64655" d="M60 80h10v5H60zM60 85h20v5H60zM65 90h15v5H65zM70 95h10v5H70z"/>
+
+</g>
+<path id="run-08-far-leg" fill="#242121" d="M50 110h25v5H50zM50 115h25v5H50zM65 120h10v5H65zM65 125h20v5H65zM70 130h15v5H70z"/>
+<path id="run-08-far-foot" fill="#595050" d="M65 120h10v5H65zM65 125h20v5H65zM70 130h15v5H70z"/>
+
+<path id="run-08-near-leg" fill="#595050" d="M25 110h10v5H25zM10 115h10v5H10zM25 115h10v5H25zM10 120h25v5H10zM15 125h15v5H15z"/>
+<g id="run-08-torso"><path fill="#E75C6C" d="M20 77h50v33H20z"/>
+<path fill="#242121" d="M20 90h10v20h40v10H20z"/></g>
+
+<g id="run-08-near-arm" transform="translate(0 0)">
+<path id="run-08-near-arm-bent-arm" fill="#EAB997" d="M20 90h20v5H20zM20 95h20v5H20zM20 100h15v5H20zM20 105h10v5H20z"/>
+<path id="run-08-near-arm-t-shirt-sleeve" fill="#E75C6C" d="M20 80h10v5H20zM20 85h10v5H20zM20 90h10v5H20zM20 95h10v5H20z"/>
+<path id="run-08-near-arm-cuff" fill="#C64655" d="M20 95h10v5H20z"/>
+</g>
+</g>
+<g id="run-08-head" transform="translate(5 7)"><rect x="10" y="40" width="70" height="40" fill="#EAB997"/>
+<rect y="48" width="10" height="20" fill="#EAB997"/>
+<rect x="30" y="60" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="60" width="10" height="10" fill="black"/>
+<rect x="80" y="10" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="30" y="50" width="10" height="10" fill="black"/>
+<rect x="60" y="50" width="10" height="10" fill="black"/>
+<rect x="40" y="30" width="20" height="50" fill="#EAB997"/>
+<rect x="30" y="30" width="40" height="20" fill="#EAB997"/>
+<rect x="70" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="20" y="30" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="38" width="10" height="10" fill="#79383E"/>
+<rect y="30" width="10" height="18" fill="#79383E"/>
+<rect x="10" y="48" width="10" height="10" fill="#79383E"/>
+<rect x="60" y="20" width="10" height="10" fill="#79383E"/>
+<rect y="20" width="80" height="10" fill="#79383E"/>
+<rect x="50" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect x="20" y="60" width="10" height="10" fill="black" fill-opacity="0.1"/>
+<rect y="10" width="20" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="60" height="10" fill="#79383E"/>
+<rect x="10" width="10" height="10" fill="#79383E"/>
+<rect x="10" y="10" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="20" width="50" height="10" fill="#79383E"/>
+<rect x="20" width="10" height="10" fill="white" fill-opacity="0.15"/>
+<rect x="60" y="10" width="10" height="10" fill="#4F292C"/>
+<rect x="70" y="10" width="10" height="10" fill="#79383E"/></g>
+</g>
+</svg>
