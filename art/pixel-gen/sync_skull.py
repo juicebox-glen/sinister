@@ -32,6 +32,8 @@ import sys
 import json
 from pathlib import Path
 
+from check_pile_radii import check_page
+
 PAGES_JS = Path(__file__).resolve().parents[2] / "pages-data.js"
 PAGES_WITH_SW_CONVENTION = ("intro", "games", "after")
 PAGES_WITH_FIXED_CANVAS = ("wait",)
@@ -77,6 +79,7 @@ def sync_skull(rows):
 
     changed_pages = []
     pending = {}  # key -> new base64 entry text, applied only if everything checks out
+    radius_warnings = []  # non-fatal: see check_pile_radii.py
 
     for key in PAGES_WITH_SW_CONVENTION + PAGES_WITH_FIXED_CANVAS:
         m = re.search(r'"%s":\s*"([^"]*)"' % key, data)
@@ -172,6 +175,8 @@ def sync_skull(rows):
         if not ok:
             return {"ok": False, "error": f"page '{key}' failed JS syntax check: {err[:400]}"}
 
+        radius_warnings.extend(check_page(key, html))
+
         new_b64 = base64.b64encode(html.encode("utf-8")).decode("ascii")
         pending[key] = (old_entry, '"%s": "%s"' % (key, new_b64))
         changed_pages.append(key)
@@ -182,13 +187,16 @@ def sync_skull(rows):
         data = data.replace(old_entry, new_entry, 1)
 
     PAGES_JS.write_text(data)
-    return {
+    result = {
         "ok": True,
         "pages_updated": changed_pages,
         "grid": f"{cols}x{rowcount}",
         "note": "headgear/variant overlays (v===1..7) were NOT repositioned; "
                 "they're still placed for the original 12-wide skull.",
     }
+    if radius_warnings:
+        result["radius_warnings"] = radius_warnings
+    return result
 
 
 if __name__ == "__main__":
